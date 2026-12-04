@@ -1,4 +1,31 @@
-# THPS 2X Recompiled
+<p align="center">
+  <img src="assets/icon_256.png" alt="THPS 2X Recompiled" width="160">
+</p>
+
+<h1 align="center">THPS 2X Recompiled</h1>
+
+<p align="center">
+  <b>Tony Hawk's Pro Skater 2X (Xbox, USA) as a native game for Windows and Linux - rebuilt from its own code on your PC.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/almost-drowned-rat/THPS2X-Recompiled?label=release"></a>
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android/releases/latest"><img alt="Android" src="https://img.shields.io/github/v/release/almost-drowned-rat/THPS2X-Recompiled-Android?label=android"></a>
+  <img alt="Windows | Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-informational">
+  <img alt="Vulkan 1.3" src="https://img.shields.io/badge/renderer-Vulkan%201.3-red">
+  <a href="LICENSE"><img alt="GPL-3.0-or-later" src="https://img.shields.io/badge/licence-GPL--3.0--or--later-green"></a>
+</p>
+
+<p align="center">
+  <a href="#highlights">Highlights</a> ·
+  <a href="#play-in-three-steps">Play in three steps</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#getting-started">Download</a> ·
+  <a href="#features-in-detail">Features</a> ·
+  <a href="#linux">Linux</a> ·
+  <a href="#building-from-source">Building</a> ·
+  <a href="https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android">Android</a>
+</p>
 
 A static recompilation of *Tony Hawk's Pro Skater 2X* (Xbox, USA) into native PC code, with a Vulkan renderer and a
 set of modern extras: higher resolutions, widescreen, 120 fps, custom soundtracks, button remapping and a full settings menu inside the game.
@@ -10,9 +37,25 @@ set of modern extras: higher resolutions, widescreen, 120 fps, custom soundtrack
 > **Android:** the Android version is its own app and repository -
 > [THPS2X-Recompiled-Android](https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android).
 
----
+## Highlights
 
-## Highlights: play it like the originals
+| | | |
+|---|---|---|
+| 🛹 | **Play it like the originals** | - classic career: THPS 1 levels first, then THPS 2, then 2X<br>- SCORE CALCULATION THPS 1: trick values, multiplier and repeat penalty of THPS 1<br>- PHYSICS ORIGINAL THPS 2 PS1: shorter, snappier jumps<br>- manuals off, as in THPS 1 |
+| 🎛️ | **Gameplay options** | - PLAYSTYLE XBOX or PS2 (spins on Black / White)<br>- 180 spin taps on, off or on separate buttons<br>- BIG DROP and WALL BAIL without bails<br>- LOOSE special tricks input<br>- REMEMBER CAMERA<br>- Y puts the selected line back to its default |
+| 🎥 | **Free camera** | - the right stick turns the camera around the skater<br>- invert X / Y, sensitivity per axis, reset speed<br>- CAMERA RESET on a button of your choice<br>- CAMERA OPTIONS in the pause menu<br>- field of view +5 up to +30 degrees |
+| ⚙️ | **Native port** | - the original Xbox code translated to C ahead of time<br>- compiled for your PC, no CPU emulation at run time<br>- Vulkan 1.3 renderer on every platform, SDL3 for window, input and audio<br>- game logic on its own clock: the game never speeds up |
+| 🖥️ | **Resolution and widescreen** | - render resolution from 640X480 up to about 5 times the lines (e.g. 3840X2160)<br>- 4:3, 16:9, 16:10 or 21:9 - real widescreen, not stretched<br>- 21:9 at the monitor's exact ratio<br>- the HUD in its original proportions<br>- menus and movies 4:3 or stretched, your choice<br>- split screen handled |
+| ✨ | **Post processing** | - antialiasing: FXAA, SMAA, MSAA 2x or 4x<br>- anisotropic filter up to 16x<br>- the game's motion blur on or off<br>- brightness: original, brighter or darker<br>- upscaling with AMD FSR 1.0 (preset and sharpness) |
+| 🎞️ | **120 fps and smooth frames** | - 60 fps (original) or 120 fps<br>- gravity, speed, timer and replays exactly as at 60 fps<br>- on 120 / 180 / 240 Hz displays the game's clock follows the display<br>- SHADER COMPILE HYBRID: no waiting for shaders<br>- on-screen FPS, frame time and game speed |
+| 📻 | **Custom soundtracks** | - your own music in `media`<br>- MP3, FLAC, Ogg Vorbis and WAV<br>- every folder with music is one soundtrack, folders can be nested<br>- game music, all your albums, combined or a single album<br>- in order or shuffled, `.m3u` playlists<br>- your choice is remembered |
+| 🕹️ | **Button cheats** | - the game's button cheats as a list of 30<br>- no typing codes with LT held<br>- each line says what the cheat does and its code<br>- any combination works |
+| 🎮 | **Controls** | - gamepads out of the box via SDL3, with rumble<br>- keyboard and every gamepad (Xbox, PlayStation, Switch, generic) remappable per device<br>- button mapping per player (PLAYER 1-4)<br>- a bad mapping can never lock you out of the menus |
+| 📦 | **Installer and one folder** | - one setup window: your disc image and the install folder, then **Go**<br>- the image is checked, extracted and verified<br>- a wrong game or an unsupported version is refused with a clear message<br>- the compiler ships with the release, no internet needed<br>- one folder, movable even to a USB stick, nothing written outside it |
+| 🐧 | **Linux** | - a native Linux build since 2.0: AppImage or `.tar.gz`<br>- Vulkan 1.3 with Mesa RADV / ANV or the NVIDIA driver<br>- the compiler and Python come with the download<br>- the Windows build also runs under Proton / Wine (best effort) |
+| 📱 | **Android** | - an app of its own, with its own version numbers<br>- touch controls, gamepads and a handheld's own controls<br>- 60 or 120 fps on the device<br>- your own soundtracks imported in the app<br>- [THPS 2X Recompiled for Android](https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android) |
+
+### Play it like the originals
 
 - **Classic career** – THPS 1 levels first, then THPS 2, then 2X, each part with its own rules (see *Classic
   career*).
@@ -23,133 +66,32 @@ set of modern extras: higher resolutions, widescreen, 120 fps, custom soundtrack
 
 All three are in **Options → GENERAL OPTIONS** (CAREER MODE, and GAMEPLAY for the two switches).
 
----
+## Play in three steps
 
-## Features
+1. **Download** the build for your system from [Releases](https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/latest) (or the [Android app](https://github.com/almost-drowned-rat/THPS2X-Recompiled-Android/releases/latest)).
+2. **Start it and pick your disc image** - your own *Tony Hawk's Pro Skater 2X* (USA) - and the folder to install into.
+3. **Wait a few minutes once** while your game is built - then play. Every later start goes straight in.
 
-### Native port, no emulator
-- The original Xbox code is translated to C ahead of time and compiled for the PC – no CPU emulation at run time.
-- **Vulkan 1.3** renderer on every platform, **SDL3** for window, input and audio, plain **C** code.
-- Game logic runs on its own clock: the game never speeds up, whatever the frame rate.
+## How it works
 
-### Rearranged options menu
-Everything is set inside the game's own **Options** menu – no external tool, no overlay. New entries:
+```mermaid
+flowchart LR
+    A["Your disc image<br/>(USA)"] --> B["Check, extract<br/>and verify"]
+    B --> C["Translate<br/>Xbox code to C"]
+    C --> D["Compile<br/>for your PC"]
+    D --> E["Native THPS 2X<br/>Vulkan + SDL3"]
+```
 
-| Entry | What it does |
-|---|---|
-| **CONTROLS → RECOMP CONTROL OPTIONS** | Per player (PLAYER 1-4): **BUTTON MAPPING** (pick the input device, then remap its buttons) and the free camera settings (see *Free camera*). |
-| **GENERAL OPTIONS** | Career mode, soundtracks, the game's own four options and the gameplay options (see below). |
-| **RECOMP OPTIONS** | All port settings (see below). |
-| **QUIT GAME** | Closes the game after a question (it opens on NO). The pause menu in a level has QUIT GAME too. |
-
-### GENERAL OPTIONS
-One list, changed with left / right or A and saved at once. **Y puts the selected line back to its default** -
-only that line.
-
-| Setting | Values |
-|---|---|
-| **Career mode** | ORIGINAL or CLASSIC, for new careers (see *Classic career*). A career keeps the mode it started with. |
-| **Soundtracks ▸** | The music source and the playback mode (see *Custom soundtracks*). |
-| **Trick tips, Score display, Quick chat** | The game's own options, ON (default) or OFF. (Motion blur moved to RECOMP OPTIONS.) |
-| **Gameplay ▸** | The gameplay options below, in their own list (Y works there too). |
-| **Pause menu ▸** | Which lines the pause menu shows: CAMERA OPTIONS, QUIT GAME and SOUND OPTIONS, each ON (default) or OFF. CONTINUE, RETRY and END RUN always stay. |
-
-**GAMEPLAY:**
-
-| Setting | Values |
-|---|---|
-| **Playstyle** | XBOX (original) or PS2: spins on Black / White (on a modern pad the shoulder buttons LB / RB), nollie and switch stay on the triggers. Works on top of your button mapping - if Black / White are not mapped to anything, PS2 has no spins. |
-| **180 spin taps** | ON (original), OFF: tapping a spin button in the air no longer turns 180°, holding it still spins. SEPARATE BUTTONS: the spin buttons only spin while held, the quick 180s come from the other pair - Black / White with PLAYSTYLE XBOX, LT / RT with PS2 (on a keyboard, map them in BUTTON MAPPING). |
-| **Big drop** | ORIGINAL: a drop from a moderate height scores BIG DROP, from a very great height you bail. NO BAIL: no bail, the drop counts as BIG DROP. OFF: neither - every drop lands like a normal one. |
-| **Wall bail** | ORIGINAL or NO BAIL: holding grind into a wall at an angle too steep for a wallride (60° or more) no longer bails - the skater meets the wall as without grind. Wallrides themselves work as before. |
-| **Manuals** | ON (original) or OFF: no manuals or nose manuals, as in THPS 1. |
-| **Special tricks input** | TIGHT (original) or LOOSE: a trick combo (a special such as up, down + B) also comes out when a spin button is pressed between its steps, or when the thumb rolls over a diagonal on the D-pad between two steps. Side effect: a diagonal grab rolled into from one of its two directions counts as that direction's grab. |
-| **Physics** | 2X (original) or ORIGINAL THPS 2 PS1: the gravity and flat-ground ollie of THPS 2 on the PlayStation. 2X lowered the gravity by about 8 % and made the ollie about 12 % stronger; with ORIGINAL THPS 2 PS1 a flat ollie is about 20 % shorter in the air, as on the PS1. Applies at once. |
-| **Score calculation** | THPS 2 (original) or THPS 1: tricks score their THPS 1 values, the multiplier counts the tricks of the combo plus the last air's spin (as in THPS 1), no switch bonus, no perfect / sloppy landing factor, the repeat penalty 100 / 75 / 50 / 25 / 10 %. Tricks THPS 1 did not have get a value scaled from similar tricks - in doubt the lower one. A grab tapped instead of held counts half. **Always THPS 1 in the classic career's THPS 1 levels.** |
-| **Remember camera** | OFF (original) or ON: the game puts the camera back to its first view at every level start and retry; with ON the view you picked with Back stays, also after a restart of the game. |
-
-### Classic career
-A new career with **CAREER MODE: CLASSIC** plays the parts in release order, each with its own rules:
-- **THPS 1 levels first**, opened by tapes as in THPS 1. This part pays no cash on purpose: its goals are easier than
-  the THPS 2X career's, so as a small challenge the skater cannot be pushed with stat points until the THPS 2 part.
-  **These levels always score as in THPS 1 and have no manuals** (THPS 1 had none), whatever SCORE CALCULATION and
-  MANUALS say.
-- **A Roswell medal opens the THPS 2 levels**; their cash thresholds count from $0, and cash and the shop work as usual.
-- **A Bullring medal opens the 2X levels.** Secret levels and rewards follow the original rules, with the THPS 1 part
-  in the role THPS 2 has in the original.
-- **Free Skate and Single Session** list the levels in the same order and open a part's levels only when the career
-  has opened that part. Cheat codes work as usual.
-
-### Free camera
-Per player in **CONTROLS → RECOMP CONTROL OPTIONS → PLAYER n**: **FREE CAMERA** ON lets the right stick turn the
-camera around the skater and up / down in every situation; it stays where you turned it. **INVERT CAMERA** (OFF, X,
-Y, X AND Y), **CAMERA SENSITIVITY X / Y** (0-10, 0 locks that axis) and **CAMERA RESET SPEED** (0 slow to 9 fast,
-10 jumps back at once). **CAMERA RESET** (the right stick click by default, remappable in BUTTON MAPPING) brings the
-camera back behind the skater.
-In a level, **pause → CAMERA OPTIONS** changes FIELD OF VIEW, REMEMBER CAMERA, FREE CAMERA, SENSITIVITY X / Y and
-INVERT CAMERA of the player who paused (a new FIELD OF VIEW applies after a RETRY or at the next level). GENERAL
-OPTIONS → PAUSE MENU hides it (and QUIT GAME or SOUND OPTIONS) if you don't need it.
-
-### RECOMP OPTIONS
-Changes are saved immediately. **Y puts the selected line back to its default.** Settings that need a restart are
-marked, and leaving the menu asks **RESTART NEEDED**.
-
-| Setting | Values |
-|---|---|
-| **Display ▸** | **Display mode:** Borderless (default), Fullscreen (exclusive), Windowed – window size and position are remembered. **Render resolution:** from the original 640X480 up to about 5 times the lines (e.g. 1920X1080, 2560X1440, 3840X2160) – the sizes of the chosen aspect ratio, independent of the window size (with UPSCALING FSR the FSR preset sets it). **Aspect ratio:** 4:3 (original), 16:9, 16:10 or 21:9 – real widescreen (wider view), not stretched; after a restart. Only with a wide aspect ratio: **Stretch cutscenes** OFF (pillarboxed, default) or ON; **Menus at 16:9 / 16:10 / 21:9** pillarboxed (default) or stretched; **HUD at 16:9 / 16:10 / 21:9** in its original proportions (default: SCORE and SPECIAL at the left edge, SWITCH at the right, nothing stretched) or stretched across the screen as before v1.2.0 – at once. **Field of view:** ORIGINAL or +5 up to +30 degrees on the game's own camera – at once, every aspect ratio and split screen |
-| **Post processing ▸** | **Antialiasing:** off, FXAA (default), SMAA, MSAA 2x, MSAA 4x. **Anisotropic filter:** off up to 16x. **Motion blur:** the game's own effect while skating fast, ON (default) or OFF. **Brightness:** ORIGINAL (as on the Xbox), +1 to +5 brighter or -1 to -3 darker – at once, menus and movies too. **Upscaling:** BILINEAR (default) or AMD FSR 1.0 with **FSR preset** (quality, balanced, performance) and **FSR sharpness** (low to max) |
-| **Performance ▸** | **Frame rate:** original (60 fps) or 120 fps (needs a display with 120 Hz or more, or VSync OFF). **VSync** (after a restart). On screen: **FPS**, **frame time** and **game speed**, each ON or OFF. On a 120 / 180 / 240 Hz display the game's 60 Hz clock follows the display's own refresh by itself, so every frame stays on screen equally long (no judder) |
-| **Rendering ▸** | **Shader compile:** HYBRID (default), WAIT, SKIP or OFF – how a new shader is built while you play (HYBRID: a ready-made general shader draws until the exact one is built – no waiting, no missing objects; WAIT: waits a moment, then skips; SKIP: skips the object until its shader is ready; OFF: as before 2.0, the game waits for each one). **Shader notice:** a small note on screen while shaders are built, ON (default) or OFF |
-| **Button cheats** | The game's button cheats as a list of 30 - no typing codes with LT held. Each line says what the cheat does and its code, and shows ON / OFF; A switches it, any combination works, Y switches the selected one off. One-time ones (unlock everything, 5000 cash, all gaps) say DO IT / DONE and cannot be undone. Only in the main menu's Options. |
-| **Boot animation** | Plays your own intro video before the game for example a video of original xbox boot animation ;) |
-
-### Widescreen (16:9, 16:10, 21:9)
-- Gameplay is rendered in the chosen aspect ratio (Hor+): you see more to the sides, nothing is stretched or cut.
-  21:9 takes the exact ratio of the monitor the game starts on (2560x1080, 3440x1440 and others), so no bars remain.
-- The gameplay HUD keeps its original proportions: SCORE and the SPECIAL bar at the left edge, SWITCH at the right
-  (or stretched as before, with WIDESCREEN → HUD AT 16:9: STRETCHED).
-- Menus, loading screens and movies stay 4:3 with black side bars (or optionally stretched: MENUS AT 16:9 and
-  STRETCH CUTSCENES, each on its own).
-- Split screen is handled as well.
-
-### Small comforts
-- The mouse cursor hides itself over the game window and reappears when you move the mouse.
-- The name entry after a high score starts with the initials you entered last time.
-
-### 120 fps
-- Optional, on displays with at least 120 Hz. On slower displays the game stays at 60 fps - unless V-Sync is OFF:
-  then 120 fps runs on any display (for example a 60 Hz monitor: smaller tears and slightly fresher input, at
-  twice the GPU work). V-Sync changes apply after a restart.
-- Gravity, speed, the session timer, pop-up messages and replays behave exactly like at 60 fps.
-
-### Custom soundtracks
-Put your own music into the `media` folder and choose it in **Options → GENERAL OPTIONS → SOUNDTRACKS**:
-- **SOUNDTRACK** (left / right): game music, **ALL CUSTOM SOUNDTRACKS** (all your albums), **COMBINED** (game music +
-  your albums) or a single album of yours.
-- **PLAYBACK MODE:** **PLAY IN ORDER** - one song after the other; a new level or a retry goes on with the next song
-  instead of starting over - or **SHUFFLE**.
-- Your choice is remembered (the original game forgets it at every start). The in-game picker in the pause menu
-  keeps working.
-
-### Button remapping
-- Keyboard and every gamepad (Xbox, PlayStation, Switch, generic) can be remapped per device; identical pads share
-  one mapping.
-- The menus always stay usable with the default layout, so a bad mapping can never lock you out.
-
-### Everything in one folder
-- The port runs from one folder that can be moved or copied anywhere – even to a USB stick.
-- **Nothing is written outside it:** no registry, no AppData, no shortcuts, no temp files left behind.
-
-### Installer built in
-- A small setup window asks for your disc image and the folder to install into, then **Go**: it checks, extracts
-  and verifies the image, builds the game on your PC and shows the progress; then the game starts. Your disc image
-  is only read, never changed or deleted. Quitting during the installation asks first and stops cleanly.
-- A wrong game or an unsupported version is refused with a clear message, and the image is kept.
-- No Vulkan 1.3 graphics card: the setup and the game say so in a message instead of crashing.
+The original Xbox code is translated to C ahead of time and compiled on your PC at the first start - a few minutes,
+only once; the compiler ships inside the release, nothing is downloaded. Around the game's own code everything is
+new: the Vulkan renderer, SDL3 for window, input and audio, and the settings in the game's own menus. Because the game
+is built on your machine from your own disc, neither the game's code nor its data are shipped here.
 
 ---
 
 ## Getting started
+
+Download the latest release from [Releases](https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases).
 
 ### Requirements
 - Windows 10/11, 64-bit, or Linux, 64-bit (native build, see *Linux*)
@@ -160,6 +102,15 @@ Put your own music into the `media` folder and choose it in **Options → GENERA
   devices found - a driver update often adds Vulkan 1.3.
 - Your own copy of *Tony Hawk's Pro Skater 2X* (USA)
 - About **2 GB** of free disk space (no internet needed: the compiler ships inside the release zip)
+
+| | Windows | Linux | Android |
+|---|---|---|---|
+| System | Windows 10 / 11, 64-bit | x86-64, glibc 2.35+ | Android 10+, arm64 |
+| Graphics | Vulkan 1.3 (dynamic rendering + `VK_KHR_push_descriptor`) | Vulkan 1.3 (Mesa RADV / ANV or NVIDIA) | Vulkan 1.3, or a Turnip driver on Adreno |
+| Game | your *Tony Hawk's Pro Skater 2X* (USA) disc image | same | same |
+| Disk space | about 2 GB | about 2 GB | about 3 GB at the first start, about 1.5 GB after it |
+| First start | a few minutes, once | a few minutes, once | a few minutes, once |
+
 
 ### Supported version
 
@@ -199,6 +150,178 @@ v1.2.8 stays on the release page as a fallback.
 > **Windows warning:** the exe is not signed. **SmartScreen** shows "Windows protected your PC" – click
 > **More info → Run anyway**. **Smart App Control** (Windows 11) blocks unsigned apps completely; the port can only
 > run with Smart App Control turned off.
+
+---
+
+## Features in detail
+
+Click a topic to open it.
+
+<details>
+<summary><b>Native port and the options menu</b></summary>
+
+**Native port, no emulator**
+
+- The original Xbox code is translated to C ahead of time and compiled for the PC – no CPU emulation at run time.
+- **Vulkan 1.3** renderer on every platform, **SDL3** for window, input and audio, plain **C** code.
+- Game logic runs on its own clock: the game never speeds up, whatever the frame rate.
+
+**Rearranged options menu**
+
+Everything is set inside the game's own **Options** menu – no external tool, no overlay. New entries:
+
+| Entry | What it does |
+|---|---|
+| **CONTROLS → RECOMP CONTROL OPTIONS** | Per player (PLAYER 1-4): **BUTTON MAPPING** (pick the input device, then remap its buttons) and the free camera settings (see *Free camera*). |
+| **GENERAL OPTIONS** | Career mode, soundtracks, the game's own four options and the gameplay options (see below). |
+| **RECOMP OPTIONS** | All port settings (see below). |
+| **QUIT GAME** | Closes the game after a question (it opens on NO). The pause menu in a level has QUIT GAME too. |
+
+</details>
+
+<details>
+<summary><b>GENERAL OPTIONS and gameplay</b></summary>
+
+**GENERAL OPTIONS**
+
+One list, changed with left / right or A and saved at once. **Y puts the selected line back to its default** -
+only that line.
+
+| Setting | Values |
+|---|---|
+| **Career mode** | ORIGINAL or CLASSIC, for new careers (see *Classic career*). A career keeps the mode it started with. |
+| **Soundtracks ▸** | The music source and the playback mode (see *Custom soundtracks*). |
+| **Trick tips, Score display, Quick chat** | The game's own options, ON (default) or OFF. (Motion blur moved to RECOMP OPTIONS.) |
+| **Gameplay ▸** | The gameplay options below, in their own list (Y works there too). |
+| **Pause menu ▸** | Which lines the pause menu shows: CAMERA OPTIONS, QUIT GAME and SOUND OPTIONS, each ON (default) or OFF. CONTINUE, RETRY and END RUN always stay. |
+
+**GAMEPLAY:**
+
+| Setting | Values |
+|---|---|
+| **Playstyle** | XBOX (original) or PS2: spins on Black / White (on a modern pad the shoulder buttons LB / RB), nollie and switch stay on the triggers. Works on top of your button mapping - if Black / White are not mapped to anything, PS2 has no spins. |
+| **180 spin taps** | ON (original), OFF: tapping a spin button in the air no longer turns 180°, holding it still spins. SEPARATE BUTTONS: the spin buttons only spin while held, the quick 180s come from the other pair - Black / White with PLAYSTYLE XBOX, LT / RT with PS2 (on a keyboard, map them in BUTTON MAPPING). |
+| **Big drop** | ORIGINAL: a drop from a moderate height scores BIG DROP, from a very great height you bail. NO BAIL: no bail, the drop counts as BIG DROP. OFF: neither - every drop lands like a normal one. |
+| **Wall bail** | ORIGINAL or NO BAIL: holding grind into a wall at an angle too steep for a wallride (60° or more) no longer bails - the skater meets the wall as without grind. Wallrides themselves work as before. |
+| **Manuals** | ON (original) or OFF: no manuals or nose manuals, as in THPS 1. |
+| **Special tricks input** | TIGHT (original) or LOOSE: a trick combo (a special such as up, down + B) also comes out when a spin button is pressed between its steps, or when the thumb rolls over a diagonal on the D-pad between two steps. Side effect: a diagonal grab rolled into from one of its two directions counts as that direction's grab. |
+| **Physics** | 2X (original) or ORIGINAL THPS 2 PS1: the gravity and flat-ground ollie of THPS 2 on the PlayStation. 2X lowered the gravity by about 8 % and made the ollie about 12 % stronger; with ORIGINAL THPS 2 PS1 a flat ollie is about 20 % shorter in the air, as on the PS1. Applies at once. |
+| **Score calculation** | THPS 2 (original) or THPS 1: tricks score their THPS 1 values, the multiplier counts the tricks of the combo plus the last air's spin (as in THPS 1), no switch bonus, no perfect / sloppy landing factor, the repeat penalty 100 / 75 / 50 / 25 / 10 %. Tricks THPS 1 did not have get a value scaled from similar tricks - in doubt the lower one. A grab tapped instead of held counts half. **Always THPS 1 in the classic career's THPS 1 levels.** |
+| **Remember camera** | OFF (original) or ON: the game puts the camera back to its first view at every level start and retry; with ON the view you picked with Back stays, also after a restart of the game. |
+
+</details>
+
+<details>
+<summary><b>Classic career and free camera</b></summary>
+
+**Classic career**
+
+A new career with **CAREER MODE: CLASSIC** plays the parts in release order, each with its own rules:
+- **THPS 1 levels first**, opened by tapes as in THPS 1. This part pays no cash on purpose: its goals are easier than
+  the THPS 2X career's, so as a small challenge the skater cannot be pushed with stat points until the THPS 2 part.
+  **These levels always score as in THPS 1 and have no manuals** (THPS 1 had none), whatever SCORE CALCULATION and
+  MANUALS say.
+- **A Roswell medal opens the THPS 2 levels**; their cash thresholds count from $0, and cash and the shop work as usual.
+- **A Bullring medal opens the 2X levels.** Secret levels and rewards follow the original rules, with the THPS 1 part
+  in the role THPS 2 has in the original.
+- **Free Skate and Single Session** list the levels in the same order and open a part's levels only when the career
+  has opened that part. Cheat codes work as usual.
+
+**Free camera**
+
+Per player in **CONTROLS → RECOMP CONTROL OPTIONS → PLAYER n**: **FREE CAMERA** ON lets the right stick turn the
+camera around the skater and up / down in every situation; it stays where you turned it. **INVERT CAMERA** (OFF, X,
+Y, X AND Y), **CAMERA SENSITIVITY X / Y** (0-10, 0 locks that axis) and **CAMERA RESET SPEED** (0 slow to 9 fast,
+10 jumps back at once). **CAMERA RESET** (the right stick click by default, remappable in BUTTON MAPPING) brings the
+camera back behind the skater.
+In a level, **pause → CAMERA OPTIONS** changes FIELD OF VIEW, REMEMBER CAMERA, FREE CAMERA, SENSITIVITY X / Y and
+INVERT CAMERA of the player who paused (a new FIELD OF VIEW applies after a RETRY or at the next level). GENERAL
+OPTIONS → PAUSE MENU hides it (and QUIT GAME or SOUND OPTIONS) if you don't need it.
+
+</details>
+
+<details>
+<summary><b>RECOMP OPTIONS</b></summary>
+
+Changes are saved immediately. **Y puts the selected line back to its default.** Settings that need a restart are
+marked, and leaving the menu asks **RESTART NEEDED**.
+
+| Setting | Values |
+|---|---|
+| **Display ▸** | **Display mode:** Borderless (default), Fullscreen (exclusive), Windowed – window size and position are remembered. **Render resolution:** from the original 640X480 up to about 5 times the lines (e.g. 1920X1080, 2560X1440, 3840X2160) – the sizes of the chosen aspect ratio, independent of the window size (with UPSCALING FSR the FSR preset sets it). **Aspect ratio:** 4:3 (original), 16:9, 16:10 or 21:9 – real widescreen (wider view), not stretched; after a restart. Only with a wide aspect ratio: **Stretch cutscenes** OFF (pillarboxed, default) or ON; **Menus at 16:9 / 16:10 / 21:9** pillarboxed (default) or stretched; **HUD at 16:9 / 16:10 / 21:9** in its original proportions (default: SCORE and SPECIAL at the left edge, SWITCH at the right, nothing stretched) or stretched across the screen as before v1.2.0 – at once. **Field of view:** ORIGINAL or +5 up to +30 degrees on the game's own camera – at once, every aspect ratio and split screen |
+| **Post processing ▸** | **Antialiasing:** off, FXAA (default), SMAA, MSAA 2x, MSAA 4x. **Anisotropic filter:** off up to 16x. **Motion blur:** the game's own effect while skating fast, ON (default) or OFF. **Brightness:** ORIGINAL (as on the Xbox), +1 to +5 brighter or -1 to -3 darker – at once, menus and movies too. **Upscaling:** BILINEAR (default) or AMD FSR 1.0 with **FSR preset** (quality, balanced, performance) and **FSR sharpness** (low to max) |
+| **Performance ▸** | **Frame rate:** original (60 fps) or 120 fps (needs a display with 120 Hz or more, or VSync OFF). **VSync** (after a restart). On screen: **FPS**, **frame time** and **game speed**, each ON or OFF. On a 120 / 180 / 240 Hz display the game's 60 Hz clock follows the display's own refresh by itself, so every frame stays on screen equally long (no judder) |
+| **Rendering ▸** | **Shader compile:** HYBRID (default), WAIT, SKIP or OFF – how a new shader is built while you play (HYBRID: a ready-made general shader draws until the exact one is built – no waiting, no missing objects; WAIT: waits a moment, then skips; SKIP: skips the object until its shader is ready; OFF: as before 2.0, the game waits for each one). **Shader notice:** a small note on screen while shaders are built, ON (default) or OFF |
+| **Button cheats** | The game's button cheats as a list of 30 - no typing codes with LT held. Each line says what the cheat does and its code, and shows ON / OFF; A switches it, any combination works, Y switches the selected one off. One-time ones (unlock everything, 5000 cash, all gaps) say DO IT / DONE and cannot be undone. Only in the main menu's Options. |
+| **Boot animation** | Plays your own intro video before the game for example a video of original xbox boot animation ;) |
+
+</details>
+
+<details>
+<summary><b>Widescreen, 120 fps and small comforts</b></summary>
+
+**Widescreen (16:9, 16:10, 21:9)**
+
+- Gameplay is rendered in the chosen aspect ratio (Hor+): you see more to the sides, nothing is stretched or cut.
+  21:9 takes the exact ratio of the monitor the game starts on (2560x1080, 3440x1440 and others), so no bars remain.
+- The gameplay HUD keeps its original proportions: SCORE and the SPECIAL bar at the left edge, SWITCH at the right
+  (or stretched as before, with WIDESCREEN → HUD AT 16:9: STRETCHED).
+- Menus, loading screens and movies stay 4:3 with black side bars (or optionally stretched: MENUS AT 16:9 and
+  STRETCH CUTSCENES, each on its own).
+- Split screen is handled as well.
+
+**Small comforts**
+
+- The mouse cursor hides itself over the game window and reappears when you move the mouse.
+- The name entry after a high score starts with the initials you entered last time.
+
+**120 fps**
+
+- Optional, on displays with at least 120 Hz. On slower displays the game stays at 60 fps - unless V-Sync is OFF:
+  then 120 fps runs on any display (for example a 60 Hz monitor: smaller tears and slightly fresher input, at
+  twice the GPU work). V-Sync changes apply after a restart.
+- Gravity, speed, the session timer, pop-up messages and replays behave exactly like at 60 fps.
+
+</details>
+
+<details>
+<summary><b>Custom soundtracks and button remapping</b></summary>
+
+**Custom soundtracks**
+
+Put your own music into the `media` folder and choose it in **Options → GENERAL OPTIONS → SOUNDTRACKS**:
+- **SOUNDTRACK** (left / right): game music, **ALL CUSTOM SOUNDTRACKS** (all your albums), **COMBINED** (game music +
+  your albums) or a single album of yours.
+- **PLAYBACK MODE:** **PLAY IN ORDER** - one song after the other; a new level or a retry goes on with the next song
+  instead of starting over - or **SHUFFLE**.
+- Your choice is remembered (the original game forgets it at every start). The in-game picker in the pause menu
+  keeps working.
+
+**Button remapping**
+
+- Keyboard and every gamepad (Xbox, PlayStation, Switch, generic) can be remapped per device; identical pads share
+  one mapping.
+- The menus always stay usable with the default layout, so a bad mapping can never lock you out.
+
+</details>
+
+<details>
+<summary><b>Everything in one folder and the built-in installer</b></summary>
+
+**Everything in one folder**
+
+- The port runs from one folder that can be moved or copied anywhere – even to a USB stick.
+- **Nothing is written outside it:** no registry, no AppData, no shortcuts, no temp files left behind.
+
+**Installer built in**
+
+- A small setup window asks for your disc image and the folder to install into, then **Go**: it checks, extracts
+  and verifies the image, builds the game on your PC and shows the progress; then the game starts. Your disc image
+  is only read, never changed or deleted. Quitting during the installation asks first and stops cleanly.
+- A wrong game or an unsupported version is refused with a clear message, and the image is kept.
+- No Vulkan 1.3 graphics card: the setup and the game say so in a message instead of crashing.
+
+</details>
 
 ---
 
