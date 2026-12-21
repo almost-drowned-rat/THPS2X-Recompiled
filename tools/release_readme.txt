@@ -39,7 +39,7 @@ only run with Smart App Control turned off.
 
 Everything stays in its folder: no registry, no AppData, no shortcuts. Saves: saves\, logs: data\.
 Full documentation, source and build instructions: https://github.com/almost-drowned-rat/THPS2X-Recompiled
-Toolkit source: https://github.com/almost-drowned-rat/xboxrecomp-option-c
+Toolkit source: https://github.com/almost-drowned-rat/Option-C
 Licences: LICENSES\ (the port GPL-3.0-or-later; the toolkit MIT, its xemu parts LGPL-2.1-or-later with their
 source in tools\licenses\source\ after the setup; llvm-mingw Apache-2.0 with LLVM exception; third-party parts
 under their own licences).

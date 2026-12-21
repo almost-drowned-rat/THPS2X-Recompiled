@@ -130,8 +130,8 @@ packs (phase 3, decision 2):** miniz's `tinfl` (richgel999/miniz `3.1.2`, commit
 
 ## Fork policy (maintainer decision, 2026-10-13)
 
-- The toolkit is the maintainer's fork of `sp00nznet/xboxrecomp` (branch `vulkan-backend`; published as
-  `almost-drowned-rat/xboxrecomp-vulkan`). General fixes (lifter, kernel, renderer) are committed there directly –
+- The toolkit is the maintainer's fork of `sp00nznet/xboxrecomp` (branch `vulkan-backend`, later `option-c`;
+  published today as `almost-drowned-rat/Option-C`). General fixes (lifter, kernel, renderer) are committed there directly –
   **no upstream PRs, not even prepared**.
 - Changes from `sp00nznet/xboxrecomp` are merged into the fork **only on the maintainer's request**.
 

@@ -10,6 +10,6 @@
   "project": "THPS 2X Recompiled",
   "status": "released",
   "targets": ["Windows", "Linux"],
-  "toolchain": "xboxrecomp-option-c",
+  "toolchain": "Option-C",
   "approach": "Static recompilation of the player's own disc on the first start, Vulkan renderer"
 }

@@ -29,7 +29,7 @@
     Readme        = "tools\release_readme.txt"
     # RecompLauncher's manifest, at the top of the zip next to the launcher (maintainer 2026-11-24: in every release)
     RecompLauncher = "recomplauncher.json"
-    # the LGPL source bundle (licence option C) from a clone of the public toolkit xboxrecomp-option-c at the release
+    # the LGPL source bundle (licence option C) from a clone of the public toolkit Option-C (formerly xboxrecomp-option-c) at the release
     # tag: the option-c snapshot made for this THPS release, tagged thps2x-v<version> (commit "xboxrecomp-option-c
     # (THPS 2X Recompiled v<version>)"); until that tag exists port_release.ps1 stops with "has no tag"
     PublicToolkit = "..\..\..\tools\xboxrecomp_option_c_public"

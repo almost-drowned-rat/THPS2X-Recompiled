@@ -459,8 +459,8 @@ names what took the time (shader compiles, textures, file reads, sleeps). Please
 ## Building from source
 
 The release exe is built from this repository and the toolkit
-[xboxrecomp-option-c](https://github.com/almost-drowned-rat/xboxrecomp-option-c) (the tag `thps2x-v<version>` of
-each release); Windows 10/11 x64.
+[Option-C](https://github.com/almost-drowned-rat/Option-C) (formerly xboxrecomp-option-c; the tag
+`thps2x-v<version>` of each release); Windows 10/11 x64.
 Folder layout (`tools\paths.ps1`; every path **without spaces**, the compiler and Ninja use them directly):
 
 ```
